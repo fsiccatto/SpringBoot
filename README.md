@@ -1,7 +1,5 @@
 # Gestión de Productos
 
-<p align="center"><img src="./logo.svg" alt="Logo" width="180" /></p>
-
 Este es la API REST sencilla para gestionar productos (nombre, descripción, precio, stock y categoría). Está hecha con Spring Boot y usa H2 en memoria para pruebas rápidas. Expone CRUD básico y actualización de stock. Incluí Swagger UI para probar los endpoints desde el navegador.
 
 ## Tecnologías
