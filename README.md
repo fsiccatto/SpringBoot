@@ -73,7 +73,7 @@ gh repo create SpringBoot --public --source . --remote origin --push
 2. Conecta el remoto y empuja:
 ```
 git branch -M main
-git remote add origin https://github.com/USUARIO/SpringBoot.git
+git remote add origin https://github.com/fsiccatto/SpringBoot.git
 git push -u origin main
 ```
 
